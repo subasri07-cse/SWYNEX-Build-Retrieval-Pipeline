@@ -1,0 +1,42 @@
+SWYNEX DOCUMENT ASSISTANT
+RETRIEVAL PIPELINE DEMO
+
+Input: practice-data.csv
+
+Documents loaded: 24
+Chunks indexed: 24
+
+TEST 1: NORMAL QUERY
+
+Query: How do I reset access?
+
+Top Retrieved Document:
+DOCUMENT-0001
+
+Section: Access
+
+Excerpt:
+Account reset requests start in account settings.
+
+Similarity Score: 0.3565
+
+Other matching documents:
+DOCUMENT-0004
+DOCUMENT-0007
+
+TEST 2: EMPTY QUERY
+
+Query: Empty input
+
+Expected: Empty result list.
+Observed: Empty result list.
+
+TEST 3: MISSING REQUIRED COLUMN
+
+Expected: Validation error.
+Observed: Required columns are missing.
+
+CONCLUSION:
+
+The retrieval pipeline demonstrates
+text indexing and relevant excerpt retrieval.
