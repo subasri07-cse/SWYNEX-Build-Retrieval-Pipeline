@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input - Account reset query,Retrieve relevant Access document,Retrieved Access document about account settings,PASS,Normal query output
+T02,Empty query,Return empty result without error,Returned empty result list,PASS,Empty query test
+T03,Missing required column,Display validation error,Required columns are missing,PASS,Invalid CSV input test
